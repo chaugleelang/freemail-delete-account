@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="How to delete your Freemail account, or delete some of your Freemail data without deleting your account." />
+    <meta name="referrer" content="no-referrer" />
+    <title>Delete your account or data: Freemail</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fdf8ee; --surface: #ffffff; --text: #132433; --dim: #5a6b7a;
+        --border: #e8dfd0; --accent: #e4572e; --accent-hover: #c94a26;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #0f1a24; --surface: #182a3a; --text: #fdf8ee; --dim: #9ab0c2;
+          --border: #2a4258; --accent: #ff6b42; --accent-hover: #ff7f5e;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg); color: var(--text); line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+      .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+      header.site { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+      .wordmark { font-size: 28px; color: var(--text); text-decoration: none; }
+      .wordmark .dot { color: var(--accent); }
+      nav.site a { color: var(--dim); text-decoration: none; font-weight: 600; font-size: 15px; }
+      nav.site a:hover { color: var(--accent); }
+      h1 { font-size: clamp(32px, 6vw, 44px); margin: 26px 0 4px; letter-spacing: -0.01em; }
+      .version { color: var(--dim); font-size: 16px; margin: 0 0 30px; }
+      h2 { font-size: 20px; margin: 30px 0 8px; }
+      p, li { font-size: 16px; }
+      p.dim, li { color: var(--dim); }
+      p strong, li strong { color: var(--text); }
+      ul, ol { padding-left: 22px; }
+      li { margin: 6px 0; }
+      a { color: var(--accent); }
+      footer.site {
+        border-top: 1px solid var(--border); margin-top: 48px; padding: 24px 0 40px;
+        color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 26px;
+        align-items: center; justify-content: space-between;
+      }
+      footer.site .links { display: flex; gap: 22px; flex-wrap: wrap; }
+      footer.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
+      footer.site a:hover { color: var(--accent); }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="https://freemail.ng/logo.svg" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <a class="wordmark serif" href="https://freemail.ng/">Freemail<span class="dot">.</span></a>
+        <nav class="site" aria-label="Site" style="display:flex;gap:18px;"><a href="https://freemail.ng/privacy.html">Privacy</a><a href="https://freemail.ng/terms.html">Terms</a><a href="https://mail.freemail.ng/">Sign in</a></nav>
+      </header>
+
+      <main>
+        <h1 class="serif">Delete your account or data</h1>
+        <p class="version">This page is for the Freemail app and Freemail webmail. It explains how to delete your whole account, how to delete some of your data without deleting your account, what is deleted, and what is kept for a short time.</p>
+
+        <h2>Delete your whole account</h2>
+        <ol>
+          <li>Sign in to the Freemail app or to webmail at <a href="https://mail.freemail.ng/">mail.freemail.ng</a>.</li>
+          <li>Go to <strong>Settings &gt; Delete account</strong>.</li>
+          <li>Confirm with your password and by typing your own email address. If you use two-factor authentication, confirm with your two-factor code or a backup code too.</li>
+          <li>Deletion is immediate and final. Your account is removed and your Freemail address stops working.</li>
+        </ol>
+        <p class="dim">Two cases are refused in Settings, for safety: an account that owns a custom domain must unlink or transfer that domain first, and system mailboxes cannot be deleted. If one of these applies to you, contact us using the steps below and we will help you close the account in the right order.</p>
+
+        <h2>Keep a copy first</h2>
+        <p class="dim">Before you delete, export your data: go to <strong>Settings &gt; Your data &gt; Download my data</strong>. You get a copy of your mail and contacts, so nothing is lost by mistake. Deleted accounts cannot be restored.</p>
+
+        <h2>Delete some data without deleting your account</h2>
+        <ul>
+          <li><strong>Mail:</strong> delete any messages you no longer want, then empty Trash. Messages left in Trash or Spam are automatically purged after 7 days.</li>
+          <li><strong>Contacts, tasks and notes:</strong> delete any items you no longer want inside the app or webmail.</li>
+          <li><strong>Whole account instead:</strong> if you want everything gone at once, use Delete your whole account above.</li>
+        </ul>
+
+        <h2>If you cannot sign in</h2>
+        <p class="dim">Write to <a href="mailto:app@freemail.ng">app@freemail.ng</a> from any email address you control and tell us the Freemail address you want deleted. We will ask you to prove the account is yours first, for example with your recovery key, and we will only delete it after that check passes. We do this so nobody can delete an account that is not theirs. You do not need to create a new account to make this request.</p>
+
+        <h2>What is deleted</h2>
+        <ul>
+          <li>Your account and sign-in details.</li>
+          <li>All of your mail, in every folder.</li>
+          <li>Your contacts, tasks, notes, signatures and filters.</li>
+          <li>Your aliases, app passwords, and your Discover and Space profile and content.</li>
+          <li>Your settings and preferences.</li>
+        </ul>
+
+        <h2>What is kept, and for how long</h2>
+        <ul>
+          <li><strong>Encrypted backups:</strong> a deleted account may remain in an encrypted backup of the whole service until that backup rotates out, up to 14 days. Backups are only used to recover the service after a failure. Deleted data is never used for anything else.</li>
+          <li><strong>Security and audit records:</strong> limited records kept to protect the service from abuse are deleted after 90 days.</li>
+          <li>Nothing else about a deleted account is kept, and we never sell or share your data.</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p class="dim">Questions about deletion: <a href="mailto:app@freemail.ng">app@freemail.ng</a>. Our full Privacy Policy is at <a href="https://freemail.ng/privacy.html">freemail.ng/privacy.html</a>.</p>
+      </main>
+
+      <footer class="site">
+        <span>&copy; 2026 Freemail</span>
+        <span class="links">
+          <a href="https://freemail.ng/">Home</a>
+          <a href="https://freemail.ng/terms.html">Terms</a>
+          <a href="https://freemail.ng/privacy.html">Privacy</a>
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
